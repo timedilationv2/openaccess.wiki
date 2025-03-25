@@ -1,4 +1,4 @@
-# 🛠 Welcome to OpenAccess
+#  Welcome to OpenAccess
 
 This is not a documentation space.  
 This is a launchpad.
@@ -9,7 +9,7 @@ For anyone who thought they were broken—until they saw the terminal and felt a
 
 ---
 
-## 🧠 What This Wiki Is
+##  What This Wiki Is
 
 A living, open-source system for:
 
@@ -37,19 +37,19 @@ You just need a terminal, a folder, and your own gravity.
 
 ---
 
-## 📜 What You Can Do Here
+##  What You Can Do Here
 
-✅ Read  
-✅ Fork  
-✅ Clone  
-✅ Document  
-✅ Submit your own build log  
-✅ Start your own repo with our starter templates  
-✅ Add a resource or guide if you learned something the hard way
+ Read  
+ Fork  
+ Clone  
+ Document  
+ Submit your own build log  
+ Start your own repo with our starter templates  
+ Add a resource or guide if you learned something the hard way
 
 ---
 
-## ✊ Who This Is For
+##  You Are Not Alone - Understand OpenAccess by Understanding OpenSource 
 
 - Self-taught coders  
 - Kids failed by school  
@@ -60,7 +60,7 @@ You just need a terminal, a folder, and your own gravity.
 
 ---
 
-## 🧬 Our Core Message
+##  Mission
 
 > **You are not late.  
 You are not broken.  
