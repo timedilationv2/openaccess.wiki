@@ -1,7 +1,6 @@
 #  Welcome to OpenAccess
 
-This is not a documentation space.  
-This is a launchpad.
+A launchpad for my fellow future dev rockstars!!
 
 OpenAccess is for the builders who were never handed the map.  
 For the self-taught, the misunderstood, the neurodivergent, the system-forgotten.  
