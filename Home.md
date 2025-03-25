@@ -71,5 +71,3 @@ This wiki is yours.
 Let’s build.
 
 — *The OpenAccess Project*
-
-I've made two revisions for typos. From now I will create a seperate log to document and provide all revisions publicly. 
