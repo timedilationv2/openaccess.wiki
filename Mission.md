@@ -8,7 +8,8 @@ Rejected people for not having credentials
 Silenced the self-taught, the fragmented, the neurodivergent
 Locked knowledge behind gatekeeping, elitism, and silence
 We exist for the ones who were outcast, overlooked, and underestimated — and still built themselves anyway.
-🚀 What We Believe
+
+What We Believe
 Execution > Permission
 We don’t wait to be accepted. We build.
 Documentation is Belonging
