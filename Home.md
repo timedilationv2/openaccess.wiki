@@ -1,4 +1,4 @@
-#  Welcome to openaxis
+#  Welcome to openaXis (i previously named it openaccess) - Will build the repo and migrate accordlingly.
 
 A launchpad for my fellow future dev rockstars!!
 
