@@ -1,4 +1,4 @@
-#  Welcome to OpenAccess
+#  Welcome to openaxis
 
 A launchpad for my fellow future dev rockstars!!
 
